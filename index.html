@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070d18">
+  <title>CSS Border Radius Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>CSS Border Radius Animation</h1>
+
+    <section class="showcase">
+      <article class="demo-card">
+        <header class="card-heading">Blob Morph</header>
+        <div class="preview">
+          <span class="preview-label">LIVE PREVIEW</span>
+          <div class="shape shape1">BLOB<span class="tagline">MORPHING BLOB</span></div>
+        </div>
+        <div class="code-heading"><span>HTML + CSS</span><i></i><i></i><i></i></div>
+        <pre><code>&lt;div class="shape1"&gt;Blob&lt;/div&gt;
+
+.shape1 {
+  width: 220px;
+  height: 220px;
+  background: linear-gradient(135deg, #60a5fa, #22d3ee, #818cf8);
+  animation: blobMorph 5s ease-in-out infinite;
+}
+
+@keyframes blobMorph {
+  0% {
+    border-radius: 42% 58% 60% 40% / 44% 36% 64% 56%;
+  }
+  50% {
+    border-radius: 30% 70% 55% 45% / 58% 30% 70% 42%;
+  }
+  100% {
+    border-radius: 42% 58% 60% 40% / 44% 36% 64% 56%;
+  }
+}</code></pre>
+      </article>
+
+      <article class="demo-card">
+        <header class="card-heading">Organic Wave</header>
+        <div class="preview">
+          <span class="preview-label">LIVE PREVIEW</span>
+          <div class="shape shape2">WAVE<span class="tagline">ORGANIC WAVE</span></div>
+        </div>
+        <div class="code-heading"><span>HTML + CSS</span><i></i><i></i><i></i></div>
+        <pre><code>&lt;div class="shape2"&gt;Wave&lt;/div&gt;
+
+.shape2 {
+  width: 220px;
+  height: 220px;
+  background: linear-gradient(135deg, #34d399, #10b981, #06b6d4);
+  animation: organicWave 4.5s linear infinite alternate;
+}
+
+@keyframes organicWave {
+  0% {
+    border-radius: 30% 70% 55% 45% / 58% 30% 70% 42%;
+  }
+  50% {
+    border-radius: 50% 50% 35% 65% / 45% 60% 40% 55%;
+  }
+  100% {
+    border-radius: 70% 30% 60% 40% / 35% 65% 35% 65%;
+  }
+}</code></pre>
+      </article>
+
+      <article class="demo-card">
+        <header class="card-heading">Squircle Pulse</header>
+        <div class="preview">
+          <span class="preview-label">LIVE PREVIEW</span>
+          <div class="shape shape3">PULSE<span class="tagline">SQUIRCLE</span></div>
+        </div>
+        <div class="code-heading"><span>HTML + CSS</span><i></i><i></i><i></i></div>
+        <pre><code>&lt;div class="shape3"&gt;Pulse&lt;/div&gt;
+
+.shape3 {
+  width: 220px;
+  height: 220px;
+  background: linear-gradient(135deg, #f472b6, #ec4899, #fb7185);
+  animation: squirclePulse 3.6s ease-in-out infinite;
+}
+
+@keyframes squirclePulse {
+  0%, 100% {
+    border-radius: 28% 28% 28% 28%;
+    transform: scale(1);
+  }
+  50% {
+    border-radius: 42% 42% 42% 42%;
+    transform: scale(1.04);
+  }
+}</code></pre>
+      </article>
+
+      <article class="demo-card">
+        <header class="card-heading">Corner Shift</header>
+        <div class="preview">
+          <span class="preview-label">LIVE PREVIEW</span>
+          <div class="shape shape4">SHIFT<span class="tagline">CORNER SHIFT</span></div>
+        </div>
+        <div class="code-heading"><span>HTML + CSS</span><i></i><i></i><i></i></div>
+        <pre><code>&lt;div class="shape4"&gt;Shift&lt;/div&gt;
+
+.shape4 {
+  width: 220px;
+  height: 220px;
+  background: linear-gradient(135deg, #f59e0b, #fb7185, #ef4444);
+  animation: cornerShift 4.8s ease-in-out infinite;
+}
+
+@keyframes cornerShift {
+  0%, 100% {
+    border-radius: 12px 12px 12px 12px;
+  }
+  25% {
+    border-radius: 80px 12px 12px 12px;
+  }
+  50% {
+    border-radius: 12px 80px 12px 80px;
+  }
+  75% {
+    border-radius: 12px 12px 80px 12px;
+  }
+}</code></pre>
+      </article>
+
+      <article class="demo-card">
+        <header class="card-heading">Breathing Card</header>
+        <div class="preview">
+          <span class="preview-label">LIVE PREVIEW</span>
+          <div class="shape shape5">CARD<span class="tagline">BREATHING RADIUS</span></div>
+        </div>
+        <div class="code-heading"><span>HTML + CSS</span><i></i><i></i><i></i></div>
+        <pre><code>&lt;div class="shape5"&gt;Card&lt;/div&gt;
+
+.shape5 {
+  width: 260px;
+  height: 170px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);
+  animation: breathingCard 4s ease-in-out infinite;
+}
+
+@keyframes breathingCard {
+  0%, 100% {
+    border-radius: 32px 32px 32px 32px;
+  }
+  50% {
+    border-radius: 80px 20px 80px 20px;
+    transform: scale(1.04);
+  }
+}</code></pre>
+      </article>
+
+      <article class="demo-card">
+        <header class="card-heading">Liquid Drop</header>
+        <div class="preview">
+          <span class="preview-label">LIVE PREVIEW</span>
+          <div class="shape shape6">DROP<span class="tagline">LIQUID DROP</span></div>
+        </div>
+        <div class="code-heading"><span>HTML + CSS</span><i></i><i></i><i></i></div>
+        <pre><code>&lt;div class="shape6"&gt;Drop&lt;/div&gt;
+
+.shape6 {
+  width: 190px;
+  height: 210px;
+  background: linear-gradient(135deg, #38bdf8, #6366f1, #a855f7);
+  animation: liquidDrop 4.2s ease-in-out infinite;
+}
+
+@keyframes liquidDrop {
+  0%, 100% {
+    border-radius: 50% 50% 45% 55% / 60% 60% 40% 40%;
+    transform: translateY(0);
+  }
+  50% {
+    border-radius: 48% 52% 58% 42% / 72% 72% 28% 28%;
+    transform: translateY(8px) scale(.96);
+  }
+}</code></pre>
+      </article>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
